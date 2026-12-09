@@ -1,6 +1,6 @@
 # \# Team Project Management
 
-# 
+#
 
 # \## Project Description
 
